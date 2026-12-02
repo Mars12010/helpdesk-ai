@@ -1,0 +1,91 @@
+request,category
+"My computer freezes whenever I open multiple browser tabs.",Technology
+"My laptop takes several minutes to start up.",Technology
+"My monitor displays a black screen after turning on the computer.",Technology
+"My computer randomly restarts while I am working.",Technology
+"My keyboard stops responding intermittently.",Technology
+"My mouse cursor moves very slowly across the screen.",Technology
+"My laptop fan runs loudly even when I am not doing anything.",Technology
+"My computer crashes whenever I open a video editing program.",Technology
+"My desktop is running much slower than it used to.",Technology
+"My computer will not recognize my USB flash drive.",Technology
+"My screen flickers while I am using my laptop.",Technology
+"My computer shuts down unexpectedly during use.",Technology
+"My laptop battery drains unusually quickly.",Technology
+"My computer keeps displaying application not responding messages.",Technology
+"My printer will not print documents from my computer.",Technology
+"My computer becomes extremely slow when downloading files.",Technology
+"My laptop overheats during normal activities.",Technology
+"My computer has no audio even though the volume is turned up.",Technology
+"My desktop freezes on the loading screen during startup.",Technology
+"My computer will not install the latest system update.",Technology
+"My laptop screen resolution suddenly changed.",Technology
+"My computer keeps losing its connection to the external monitor.",Technology
+"My applications take a long time to open.",Technology
+"My computer displays an error whenever I try to save a file.",Technology
+"My laptop touchpad is no longer responding.",Technology
+"My desktop makes unusual noises while running.",Technology
+"My computer storage is almost full and performance has slowed.",Technology
+"My laptop gets stuck whenever I try to shut it down.",Technology
+"My computer cannot detect my headphones.",Technology
+"My computer crashes when I try to run several programs at once.",Technology
+"I was charged twice for the same monthly subscription.",Billing
+"My latest invoice contains an incorrect total.",Billing
+"I would like a refund for a payment made last week.",Billing
+"My monthly subscription price increased unexpectedly.",Billing
+"I cannot find the receipt for my recent purchase.",Billing
+"My payment was declined even though I have sufficient funds.",Billing
+"I was charged for a subscription I thought I had canceled.",Billing
+"My invoice lists a service I never purchased.",Billing
+"I need an itemized invoice for my latest payment.",Billing
+"My refund has not appeared on my payment statement.",Billing
+"I was billed for an entire year instead of one month.",Billing
+"My payment confirmation shows the wrong amount.",Billing
+"I need to update the billing method for my subscription.",Billing
+"My account was charged a late payment fee incorrectly.",Billing
+"I received an invoice for a service that was never activated.",Billing
+"My promotional discount was not applied to my bill.",Billing
+"I need a copy of an invoice from a previous month.",Billing
+"My subscription renewal charge occurred earlier than expected.",Billing
+"I paid my invoice but the payment still shows as outstanding.",Billing
+"I want to dispute an unexpected transaction on my account.",Billing
+"My refund request was approved but I have not received it.",Billing
+"I was charged tax twice on my recent order.",Billing
+"My invoice has the wrong subscription plan listed.",Billing
+"I need clarification about the extra fees on my bill.",Billing
+"My payment was processed but I received another payment reminder.",Billing
+"I accidentally purchased the same service twice and need a refund.",Billing
+"My billing statement does not include my recent payment.",Billing
+"I was charged after my free trial ended without noticing.",Billing
+"I need to change the billing frequency from annual to monthly.",Billing
+"My invoice total does not match the price shown at checkout.",Billing
+"I forgot my password and cannot sign in to my account.",Account Access
+"My account is locked after too many unsuccessful login attempts.",Account Access
+"I am not receiving the password reset email.",Account Access
+"I cannot sign in because my verification code is not working.",Account Access
+"I lost access to the email address associated with my account.",Account Access
+"My account recovery request keeps getting rejected.",Account Access
+"I am unable to log in after changing my password.",Account Access
+"My authentication app is not generating valid verification codes.",Account Access
+"I cannot remember my username.",Account Access
+"My account keeps asking me to verify my identity.",Account Access
+"I accidentally locked myself out of my account.",Account Access
+"My password reset link has expired before I could use it.",Account Access
+"I cannot access my account from a new device.",Account Access
+"My sign-in page keeps returning me to the login screen.",Account Access
+"I no longer have access to my recovery phone number.",Account Access
+"My account verification email never arrived.",Account Access
+"I am having trouble completing the account recovery process.",Account Access
+"My login credentials are being rejected even though they are correct.",Account Access
+"I cannot get past the two-factor authentication screen.",Account Access
+"My account was temporarily disabled and I cannot sign in.",Account Access
+"I need help recovering access to my forgotten account.",Account Access
+"My security verification questions are not being accepted.",Account Access
+"I cannot sign in because my recovery code is missing.",Account Access
+"My account login is unavailable after a recent password change.",Account Access
+"I am stuck in a repeated authentication loop.",Account Access
+"I cannot access my account because I lost my security key.",Account Access
+"My sign-in attempt says my account cannot be found.",Account Access
+"I need to recover an account that I have not accessed in months.",Account Access
+"My login session expires immediately after I sign in.",Account Access
+"I cannot verify my identity to regain access to my account.",Account Access
